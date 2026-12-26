@@ -1,0 +1,26 @@
+{
+ "header": {
+  "X-HackerOne-Research": "ivani123"
+ },
+ "cards": [
+  {
+   "title": "shade",
+   "commit": "7f67ed662997414e37634a8fab928cebc5b29bf9",
+   "tool": "other-tool",
+   "category": "/language:javascript-typescript"
+  },
+  {
+   "title": "bulb",
+   "commit": "33e09e4ba6dfe2d44ad20e6578c17547217b711e",
+   "tool": "other-tool",
+   "category": "/language:javascript-typescript"
+  },
+  {
+   "title": "foreign number",
+   "commit": "7f67ed662997414e37634a8fab928cebc5b29bf9",
+   "tool": "other-tool",
+   "category": "/language:javascript-typescript",
+   "number": 4
+  }
+ ]
+}
